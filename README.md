@@ -10,6 +10,7 @@ config/universe.csv     lista spółek (included = 1 w próbie, 0 wyłączone z 
 src/config.py           wszystkie założenia: okres, podział danych, benchmark, waluty
 src/01_download.py      krok 1: pobranie danych surowych
 src/02_validate.py      krok 2: walidacja danych, raport w output/validation/
+src/03_build_monthly.py krok 3: stopy zwrotu w USD (dzienne i miesięczne) w data/processed/
 src/data_io.py          wczytywanie danych surowych (wspólne dla kolejnych kroków)
 docs/rejestr_decyzji.md rejestr decyzji badawczych
 data/raw/<data>/        dane surowe – każde pobranie w osobnym folderze, nigdy nie nadpisywane
@@ -38,6 +39,11 @@ i `config/universe.csv`, dane surowe tylko w `data/raw/`, wyniki tylko w `output
    python src/02_validate.py
    ```
    Raport: `output/validation/validation_report.md`, flagi do sprawdzenia: `output/validation/validation_flags.csv`.
+5. Zbuduj dane przetworzone:
+   ```
+   python src/03_build_monthly.py
+   ```
+   Wynik: `data/processed/` (stopy zwrotu w USD, benchmark, czynniki, lista korekt kursów).
 
 ## Co powstaje po pobraniu
 
