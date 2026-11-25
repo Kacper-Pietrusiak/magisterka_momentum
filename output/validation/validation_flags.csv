@@ -1,0 +1,30 @@
+ticker,check,date,value,note
+600519.SS,przerwa w notowaniach,2020-02-03,11.0,dni kalendarzowych bez notowan
+600519.SS,przerwa w notowaniach,2023-10-09,11.0,dni kalendarzowych bez notowan
+600519.SS,przerwa w notowaniach,2024-02-19,11.0,dni kalendarzowych bez notowan
+000858.SZ,przerwa w notowaniach,2020-02-03,11.0,dni kalendarzowych bez notowan
+000858.SZ,przerwa w notowaniach,2023-10-09,11.0,dni kalendarzowych bez notowan
+000858.SZ,przerwa w notowaniach,2024-02-19,11.0,dni kalendarzowych bez notowan
+UNITDSPR.NS,skrajna stopa zwrotu,2012-11-12,0.3473,"sprawdz: split, blad danych albo prawdziwe zdarzenie"
+ABEV3.SA,skok Adj/Close,2015-01-08,0.0615,podejrzana korekta o dywidende lub split
+ABEV3.SA,skok Adj/Close,2022-12-20,0.0527,podejrzana korekta o dywidende lub split
+ABEV3.SA,skok Adj/Close,2023-12-20,0.0523,podejrzana korekta o dywidende lub split
+ABEV3.SA,skok Adj/Close,2024-12-20,0.0551,podejrzana korekta o dywidende lub split
+ABEV3.SA,skok Adj/Close,2025-12-19,0.0554,podejrzana korekta o dywidende lub split
+STZ,skrajna stopa zwrotu,2013-02-14,0.3723,"sprawdz: split, blad danych albo prawdziwe zdarzenie"
+SAM,skrajna stopa zwrotu,2020-07-24,0.2565,"sprawdz: split, blad danych albo prawdziwe zdarzenie"
+SAM,skrajna stopa zwrotu,2021-07-23,-0.2602,"sprawdz: split, blad danych albo prawdziwe zdarzenie"
+TWE.AX,skrajna stopa zwrotu,2020-01-29,-0.2596,"sprawdz: split, blad danych albo prawdziwe zdarzenie"
+AMB.WA,skok Adj/Close,2012-10-10,0.0613,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2014-10-16,0.0526,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2015-10-20,0.0613,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2016-10-19,0.0686,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2017-10-20,0.0558,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2018-10-23,0.0612,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2022-11-02,0.0521,podejrzana korekta o dywidende lub split
+AMB.WA,skok Adj/Close,2025-10-31,0.059,podejrzana korekta o dywidende lub split
+FX CLP,skrajna zmiana kursu,2014-04-10,98.9634,"sprawdz, czy to nie blad notowania"
+FX CLP,skrajna zmiana kursu,2014-04-11,-0.99,"sprawdz, czy to nie blad notowania"
+FX CLP,skrajna zmiana kursu,2016-12-22,131.754,"sprawdz, czy to nie blad notowania"
+FX CLP,skrajna zmiana kursu,2016-12-23,-0.9925,"sprawdz, czy to nie blad notowania"
+FX CLP,skrajna zmiana kursu,2022-07-21,0.133,"sprawdz, czy to nie blad notowania"

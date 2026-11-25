@@ -9,6 +9,9 @@ osiąga po kosztach i poza próbą projektową wyższy zwrot skorygowany o ryzyk
 config/universe.csv     lista spółek (included = 1 w próbie, 0 wyłączone z uzasadnieniem)
 src/config.py           wszystkie założenia: okres, podział danych, benchmark, waluty
 src/01_download.py      krok 1: pobranie danych surowych
+src/02_validate.py      krok 2: walidacja danych, raport w output/validation/
+src/data_io.py          wczytywanie danych surowych (wspólne dla kolejnych kroków)
+docs/rejestr_decyzji.md rejestr decyzji badawczych
 data/raw/<data>/        dane surowe – każde pobranie w osobnym folderze, nigdy nie nadpisywane
 data/processed/         dane przetworzone (kolejne kroki)
 output/                 tabele, wykresy, raporty
@@ -30,6 +33,11 @@ i `config/universe.csv`, dane surowe tylko w `data/raw/`, wyniki tylko w `output
    ```
    Skrypt wypisuje postęp i na końcu listę błędów. Jeśli któryś ticker się nie pobrał
    (Yahoo czasem przerywa połączenie), uruchom skrypt ponownie – powstanie nowy folder.
+4. Sprawdź dane:
+   ```
+   python src/02_validate.py
+   ```
+   Raport: `output/validation/validation_report.md`, flagi do sprawdzenia: `output/validation/validation_flags.csv`.
 
 ## Co powstaje po pobraniu
 
