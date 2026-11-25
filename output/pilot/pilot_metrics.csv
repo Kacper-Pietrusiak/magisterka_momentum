@@ -1,0 +1,6 @@
+portfel,miesiace,CAGR_%,zmiennosc_roczna_%,Sharpe,maks_obsuniecie_%,najgorszy_miesiac_%,skosnosc,kurtoza_nadwyzkowa,sredni_obrot_mies_%
+"Momentum 12-1, koszt 0 pb",72,23.653,18.577,1.19,-21.587,-9.739,0.47,0.622,39.676
+"Momentum 12-1, koszt 10 pb",72,22.969,18.583,1.16,-21.811,-9.791,0.472,0.619,39.676
+"Momentum 12-1, koszt 25 pb",72,21.949,18.594,1.114,-22.146,-9.87,0.473,0.616,39.676
+"Momentum 12-1, koszt 50 pb",72,20.265,18.615,1.037,-22.702,-10.001,0.476,0.609,39.676
+MSCI World (URTH),72,13.944,14.274,0.924,-21.108,-13.092,-0.559,2.266,0.0
