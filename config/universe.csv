@@ -1,32 +1,32 @@
-ticker,name,country,currency,segment,included,note
-DGE.L,Diageo,Wielka Brytania,GBP,spirytusy,1,
-RI.PA,Pernod Ricard,Francja,EUR,spirytusy,1,
-BF-B,Brown-Forman,USA,USD,spirytusy,1,
-RCO.PA,Remy Cointreau,Francja,EUR,spirytusy,1,
-CPR.MI,Campari,Wlochy,EUR,spirytusy,1,
-600519.SS,Kweichow Moutai,Chiny,CNY,baijiu,1,
-000858.SZ,Wuliangye Yibin,Chiny,CNY,baijiu,1,
-UNITDSPR.NS,United Spirits,Indie,INR,spirytusy,1,
-RADICO.NS,Radico Khaitan,Indie,INR,spirytusy,1,
-CSW-A.TO,Corby Spirit and Wine,Kanada,CAD,spirytusy,1,mala plynnosc - sprawdzic w walidacji
-ABI.BR,AB InBev,Belgia,EUR,piwo,1,
-HEIA.AS,Heineken,Holandia,EUR,piwo,1,
-CARL-B.CO,Carlsberg,Dania,DKK,piwo,1,
-TAP,Molson Coors,USA,USD,piwo,1,
-ABEV3.SA,Ambev,Brazylia,BRL,piwo,1,
-0168.HK,Tsingtao Brewery,Chiny (HK),HKD,piwo,1,
-UBL.NS,United Breweries,Indie,INR,piwo,1,
-STZ,Constellation Brands,USA,USD,piwo i wino,1,
-SAM,Boston Beer,USA,USD,piwo,1,
-TWE.AX,Treasury Wine Estates,Australia,AUD,wino,1,
-CONCHATORO.SN,Concha y Toro,Chile,CLP,wino,1,
-LPE.PA,Laurent-Perrier,Francja,EUR,szampan,1,mala plynnosc - sprawdzic w walidacji
-AMB.WA,Ambra,Polska,PLN,wino,1,mala plynnosc - sprawdzic w walidacji
-2502.T,Asahi Group,Japonia,JPY,piwo,0,wylaczona: brak istotnego momentum w Japonii (Asness i in. 2013; Fama i French 2012)
-2501.T,Sapporo,Japonia,JPY,piwo,0,wylaczona: brak istotnego momentum w Japonii (Asness i in. 2013; Fama i French 2012)
-2503.T,Kirin,Japonia,JPY,piwo,0,wylaczona: Japonia oraz duzy segment farmaceutyczny
-Y92.SI,Thai Beverage,Tajlandia (SGX),SGD,spirytusy i piwo,0,wylaczona: znaczny udzial napojow bezalkoholowych i zywnosci
-CCU,CCU,Chile,USD,piwo,0,wylaczona: duzy udzial napojow bezalkoholowych
-RBREW.CO,Royal Unibrew,Dania,DKK,piwo,0,wylaczona: duzy udzial napojow bezalkoholowych
-MGPI,MGP Ingredients,USA,USD,spirytusy,0,wylaczona: znaczny udzial skladnikow spozywczych
-0291.HK,China Resources Beer,Chiny (HK),HKD,piwo,0,wylaczona: do 2015 konglomerat - restrukturyzacja w okresie danych
+ticker,name,country,currency,segment,grupa,included,note
+DGE.L,Diageo,Wielka Brytania,GBP,spirytusy,alkohole mocne,1,
+RI.PA,Pernod Ricard,Francja,EUR,spirytusy,alkohole mocne,1,
+BF-B,Brown-Forman,USA,USD,spirytusy,alkohole mocne,1,
+RCO.PA,Remy Cointreau,Francja,EUR,spirytusy,alkohole mocne,1,
+CPR.MI,Campari,Wlochy,EUR,spirytusy,alkohole mocne,1,
+600519.SS,Kweichow Moutai,Chiny,CNY,baijiu,alkohole mocne,1,
+000858.SZ,Wuliangye Yibin,Chiny,CNY,baijiu,alkohole mocne,1,
+UNITDSPR.NS,United Spirits,Indie,INR,spirytusy,alkohole mocne,1,
+RADICO.NS,Radico Khaitan,Indie,INR,spirytusy,alkohole mocne,1,
+CSW-A.TO,Corby Spirit and Wine,Kanada,CAD,spirytusy,alkohole mocne,1,mala plynnosc - sprawdzic w walidacji
+ABI.BR,AB InBev,Belgia,EUR,piwo,piwo,1,
+HEIA.AS,Heineken,Holandia,EUR,piwo,piwo,1,
+CARL-B.CO,Carlsberg,Dania,DKK,piwo,piwo,1,
+TAP,Molson Coors,USA,USD,piwo,piwo,1,
+ABEV3.SA,Ambev,Brazylia,BRL,piwo,piwo,1,
+0168.HK,Tsingtao Brewery,Chiny (HK),HKD,piwo,piwo,1,
+UBL.NS,United Breweries,Indie,INR,piwo,piwo,1,
+STZ,Constellation Brands,USA,USD,piwo i wino,piwo,1,
+SAM,Boston Beer,USA,USD,piwo,piwo,1,
+TWE.AX,Treasury Wine Estates,Australia,AUD,wino,wino,1,
+CONCHATORO.SN,Concha y Toro,Chile,CLP,wino,wino,1,
+LPE.PA,Laurent-Perrier,Francja,EUR,szampan,wino,1,mala plynnosc - sprawdzic w walidacji
+AMB.WA,Ambra,Polska,PLN,wino,wino,1,mala plynnosc - sprawdzic w walidacji
+2502.T,Asahi Group,Japonia,JPY,piwo,piwo,0,wylaczona: brak istotnego momentum w Japonii (Asness i in. 2013; Fama i French 2012)
+2501.T,Sapporo,Japonia,JPY,piwo,piwo,0,wylaczona: brak istotnego momentum w Japonii (Asness i in. 2013; Fama i French 2012)
+2503.T,Kirin,Japonia,JPY,piwo,piwo,0,wylaczona: Japonia oraz duzy segment farmaceutyczny
+Y92.SI,Thai Beverage,Tajlandia (SGX),SGD,spirytusy i piwo,alkohole mocne,0,wylaczona: znaczny udzial napojow bezalkoholowych i zywnosci
+CCU,CCU,Chile,USD,piwo,piwo,0,wylaczona: duzy udzial napojow bezalkoholowych
+RBREW.CO,Royal Unibrew,Dania,DKK,piwo,piwo,0,wylaczona: duzy udzial napojow bezalkoholowych
+MGPI,MGP Ingredients,USA,USD,spirytusy,alkohole mocne,0,wylaczona: znaczny udzial skladnikow spozywczych
+0291.HK,China Resources Beer,Chiny (HK),HKD,piwo,piwo,0,wylaczona: do 2015 konglomerat - restrukturyzacja w okresie danych

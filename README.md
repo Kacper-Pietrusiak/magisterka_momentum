@@ -13,6 +13,7 @@ src/02_validate.py      krok 2: walidacja danych, raport w output/validation/
 src/03_build_monthly.py krok 3: stopy zwrotu w USD (dzienne i miesięczne) w data/processed/
 src/strategy.py         silnik backtestu: sygnał, wagi, obrót, koszty, miary
 src/04_pilot.py         krok 4: pilotaż wariantu bazowego na okresie projektowym
+src/05_segments.py      krok 5: stopy zwrotu wg grup produktowych (piwo, wino, alkohole mocne)
 src/data_io.py          wczytywanie danych surowych (wspólne dla kolejnych kroków)
 docs/rejestr_decyzji.md rejestr decyzji badawczych
 data/raw/<data>/        dane surowe – każde pobranie w osobnym folderze, nigdy nie nadpisywane
@@ -51,6 +52,11 @@ i `config/universe.csv`, dane surowe tylko w `data/raw/`, wyniki tylko w `output
    python src/04_pilot.py
    ```
    Wynik: `output/pilot/` (tabela miar, wykres, skład portfela, diagnostyka).
+7. Grupy produktowe (tylko okres projektowy):
+   ```
+   python src/05_segments.py
+   ```
+   Wynik: `output/segments/` (miary i stopy roczne grup, udział grup w portfelu momentum, wykresy).
 
 ## Co powstaje po pobraniu
 
